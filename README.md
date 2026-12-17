@@ -2,7 +2,7 @@
 - 👀 Estou interresado em aprender a programar desde o básico até o avançado.
 - 🌱 No momento estou estudando programação em C.
 - 💞️ Procuro colaborar em estudos mais avançados.
-- 📫 Para contato, me chame no twitter: @henriquep3015 / instagram: @henriquepjimenes 
+- 📫 Para contato, me chame no twitter: @hpjimenes / instagram: @henriquepjimenes 
 
 <!---
 HenriquePJ/HenriquePJ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
